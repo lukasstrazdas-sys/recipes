@@ -1,6 +1,7 @@
 # Guacamole
 ## Ingredients
 * avocado
-* lime
+* lemon
 * salt
 ## Instructions
+* put one avocado into a bowl.
